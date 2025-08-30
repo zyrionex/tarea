@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Actividad: Métodos de Cadenas y Objeto Math</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #1e1e1e;
+      color: #f1f1f1;
+      padding: 20px;
+    }
+    h1 {
+      color: #00b7ff;
+    }
+    .resultado {
+      background: #2c2c2c;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 8px;
+    }
+    strong {
+      color: #00ff88;
+    }
+  </style>
+</head>
+<body>
+  <h1>Resultados de la Actividad</h1>
+  <div id="salida"></div>
+
+  <script>
+  
+    let nombreCompleto = "Carlos Perez Gomez";
+    let nombre2 = "Sofia Gutierrez";
+
+  
+    const salida = document.getElementById("salida");
+
+ 
+    function mostrar(texto, valor) {
+      salida.innerHTML += `<div class="resultado"><strong>${texto}:</strong> ${valor}</div>`;
+    }
+
+  
+    mostrar("Cantidad de caracteres del nombre completo", nombreCompleto.length);
+
+    
+    mostrar("¿Incluye 'Perez'?", nombreCompleto.includes("Perez"));
+
+  
+    let registros = nombreCompleto.concat(" | ", nombre2);
+    mostrar("Registros concatenados", registros);
+
+    let reemplazo = nombreCompleto.replace("Carlos", "Juan");
+    mostrar("Reemplazo de 'Carlos' por 'Juan'", reemplazo);
+
+    
+    let partes = nombreCompleto.split(" ");
+    mostrar("Partes del nombre completo", partes.join(" - "));
+
+   
+    mostrar("Nombre en mayúsculas", nombreCompleto.toUpperCase());
+
+    
+    let conEspacios = "   " + nombreCompleto + "   ";
+    mostrar("Sin espacios extra", conEspacios.trim());
+
+    
+    let calificacion = Math.round(Math.random() * 100);
+    mostrar("Calificación aleatoria del estudiante", calificacion);
+  </script>
+</body>
+</html>
